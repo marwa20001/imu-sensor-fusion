@@ -1,0 +1,30 @@
+{
+  "tilt_rmse_deg": {
+    "accel_only": 3.81,
+    "gyro_only": 44.21,
+    "complementary_0.98": 0.95,
+    "kalman": 0.44
+  },
+  "complementary_alpha_sweep_rmse_deg": {
+    "0.9": 1.8,
+    "0.95": 1.38,
+    "0.98": 0.95,
+    "0.99": 1.3,
+    "0.995": 2.44
+  },
+  "kalman_bias_error_deg_per_s": 0.078,
+  "position_rmse_m": {
+    "gps_only": 15.249,
+    "dead_reckoning": 162.113,
+    "kalman": 1.6,
+    "kalman_outage": 1.588,
+    "gps_hold_outage": 199.616,
+    "coverage_3sigma": 1.0
+  },
+  "c_implementation": {
+    "compiler": true,
+    "max_diff_float_vs_python_deg": 2.5711826963667583e-05,
+    "max_diff_q16_vs_python_deg": 0.08089298653244563,
+    "rmse_q16_vs_truth_deg": 0.8967664709541062
+  }
+}
